@@ -60,9 +60,9 @@ Publication by topic is available here and Publication by date is available at [
 
 #### Learning to Optimize  with Applications (Foundation Models for Optimization/Automatic Algorithm Design, Neural Combinatorial Optimization)
 
-- Zikang Yu, Jinbiao Chen, Jiahai Wang*, Jianpeng Zhou，Feasibility before optimality: Feasibility-aligned policy optimization for end-to-end LLM-based combinatorial optimization, AAAI 2027.
+- Zikang Yu, Jinbiao Chen, Jiahai Wang*, Jianpeng Zhou, Feasibility before optimality: Feasibility-aligned policy optimization for end-to-end LLM-based combinatorial optimization, AAAI 2027.
 
-- Zikang Yu, Jiahai Wang*, Jinbiao Chen, Zhanhong Fang, Junyi Luo, Yi Chen，Large language model-empowered co-evolutionary model merging for neural vehicle routing solvers, AAAI 2027.
+- Zikang Yu, Jiahai Wang*, Jinbiao Chen, Zhanhong Fang, Junyi Luo, Yi Chen, Large language model-empowered co-evolutionary model merging for neural vehicle routing solvers, AAAI 2027.
 
 - Yi Chen, Zikang Yu, Jiahai Wang*, et al., Reinforcement learning enhanced LLM agents for complex vehicle routing problems, PPSN 2026.
 
