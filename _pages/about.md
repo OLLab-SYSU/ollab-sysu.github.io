@@ -22,7 +22,7 @@ Research interests include 1) **Foundation Models/Deep Learning**; 2) **Learning
 
 - Learning to Optimize with Applications (In Chinese), Science Press, Jiahai Wang, Zizhen Zhang, Jinbiao Chen et al., 2026, [L2OApp](https://github.com/OLLab-SYSU/L2OApp).
 
-- Foundation Models for Optimization and Reasoning, Springer, Jiahai Wang et al., (In preparation), [FM4OR](https://github.com/OLLab-SYSU/FM4OR).
+- Foundation Models for Optimization and Reasoning, Springer, Jiahai Wang et al., 2027.10, [FM4OR](https://github.com/OLLab-SYSU/FM4OR).
 
 ### Selected Publications:
 
